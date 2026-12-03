@@ -1,0 +1,16 @@
+using System;
+using System.Windows.Forms;
+using InventoryManager.Forms;
+
+namespace InventoryManager
+{
+    internal static class Program
+    {
+        [STAThread]
+        static void Main()
+        {
+            ApplicationConfiguration.Initialize();
+            Application.Run(new frmInventoryManager());
+        }
+    }
+}
